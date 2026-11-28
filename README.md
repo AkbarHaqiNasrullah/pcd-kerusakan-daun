@@ -17,7 +17,7 @@ Garis **merah** = lubang (latar terlihat tembus), **oranye** = bercak / perubaha
 
 Perhitungan ada di `analisis.py` (tanpa GUI, bisa dites); `app.py` hanya tampilannya.
 
-## Perbaikan dari versi awal (`PAS1.py`)
+## Perbaikan dari versi awal (`PAS-PCD.py`)
 - Gambar asli tidak lagi diubah menjadi "hanya hijau" saat dibuka; hasil digambar di atas **gambar asli**.
 - Bercak coklat/kuning kini terhitung, dan lubang kecil tidak lagi hilang oleh blur/median 5x5.
 - Latar tanah atau latar gelap tidak lagi dianggap daun (batas hijau lebih ketat, hanya objek daun terbesar yang diambil).
